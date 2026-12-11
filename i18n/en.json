@@ -1,0 +1,8 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos): the app is the demo of",
+  ".ddev.site. The app's source is in",
+  "` sets up webship-js with the step pack @webship-js/svelte-steps on such an app: its steps",
+  "`bash cmd-tools-testing.sh",
+  "server at https://",
+  "with `bash cmd-svelte-project.sh"
+]
